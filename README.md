@@ -38,6 +38,7 @@ Tools and platforms for managing freight, transportation, and logistics operatio
 - [Project44](https://www.project44.com/) — Real-time transportation visibility platform.
 - [FourKites](https://www.fourkites.com/) — Supply chain visibility and tracking solution.
 - [Descartes Systems Group](https://www.descartes.com/) — Logistics and routing optimization platform.
+- [UPS/FedEx Surcharge Effective-Date Checker](https://cincinnatus-management.github.io/ups-surcharge-audit/) — Free client-side tool to flag possible surcharge overcharges on UPS/FedEx invoices by comparing each line item against the published Daily Rate schedule in effect on the ship date.
 
 ## Procurement & Sourcing
 
