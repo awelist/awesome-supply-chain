@@ -53,6 +53,7 @@ Tools for demand planning, forecasting, and inventory planning.
 
 - [Anaplan](https://www.anaplan.com/) — Connected planning platform for supply chain and finance.
 - [Netstock](https://www.netstock.com/) — Demand planning and inventory optimization software.
+- [RunnerAr](https://runner.ar/) — Web MRP for manufacturing plants with BOM explosion, safety stock, purchase suggestions and production planning.
 - [ToolsGroup](https://www.toolsgroup.com/) — Demand forecasting and supply chain planning solutions.
 
 ## Visibility & Tracking
