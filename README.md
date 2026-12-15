@@ -45,6 +45,7 @@ Platforms for supplier management, procurement processes, and sourcing strategie
 
 - [Coupa](https://www.coupa.com/) — Business spend management and procurement platform.
 - [Ariba (SAP)](https://www.sap.com/products/spend-management/ariba.html) — Procurement and supplier network platform.
+- [CNSourceKit](https://cnsourcekit.com) — Free browser tools for estimating landed unit costs on 1688 orders, comparing DDP freight rates and checking CNY/USD exchange rate spreads.
 - [Jaggaer](https://www.jaggaer.com/) — Procurement and sourcing platform for enterprises.
 
 ## Planning & Forecasting
