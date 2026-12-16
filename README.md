@@ -38,6 +38,7 @@ Tools and platforms for managing freight, transportation, and logistics operatio
 - [Project44](https://www.project44.com/) — Real-time transportation visibility platform.
 - [FourKites](https://www.fourkites.com/) — Supply chain visibility and tracking solution.
 - [Descartes Systems Group](https://www.descartes.com/) — Logistics and routing optimization platform.
+- [GS1 Barcode Generator](https://gs1barcodegenerator.com/sscc-18-barcode-generator) — Browser-based SSCC-18, GS1-128, ITF-14, and Sunrise 2027 Digital Link barcode generator with Modulo-10 check-digit verification.
 
 ## Procurement & Sourcing
 
