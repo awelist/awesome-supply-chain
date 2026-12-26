@@ -77,6 +77,7 @@ Tools and frameworks for managing supply chain risks, compliance, and sustainabi
 
 - [Resilinc](https://www.resilinc.com/) — Supply chain risk management and resilience platform.
 - [EcoVadis](https://ecovadis.com/) — Sustainability ratings and supplier assessment platform.
+- [EUDR Express Enterprise](https://mb-global-marketplace-commercial.pages.dev/?lang=en) — Commercial offline Windows x64 workstation for EU Deforestation Regulation (EUDR) GeoJSON validation and DDS documentation preparation.
 - [Sourcemap](https://www.sourcemap.com/) — Supply chain mapping and transparency platform.
 
 ## Related Awesome Lists
