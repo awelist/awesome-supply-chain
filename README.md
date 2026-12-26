@@ -46,6 +46,7 @@ Platforms for supplier management, procurement processes, and sourcing strategie
 - [Coupa](https://www.coupa.com/) — Business spend management and procurement platform.
 - [Ariba (SAP)](https://www.sap.com/products/spend-management/ariba.html) — Procurement and supplier network platform.
 - [Jaggaer](https://www.jaggaer.com/) — Procurement and sourcing platform for enterprises.
+- [QuoteTrace Forge 8.0.0](https://mb-global-marketplace-commercial.pages.dev/?lang=en) — Offline Windows x64 industrial quote and BOM audit suite generating traceable Excel/PDF reports.
 
 ## Planning & Forecasting
 
@@ -78,6 +79,7 @@ Tools and frameworks for managing supply chain risks, compliance, and sustainabi
 - [Resilinc](https://www.resilinc.com/) — Supply chain risk management and resilience platform.
 - [EcoVadis](https://ecovadis.com/) — Sustainability ratings and supplier assessment platform.
 - [Sourcemap](https://www.sourcemap.com/) — Supply chain mapping and transparency platform.
+- [EUDR Express 4.0.0](https://mb-global-marketplace-commercial.pages.dev/?lang=en) — Desktop Windows x64 compliance workstation for EU Deforestation Regulation (EUDR) GeoJSON validation and DDS preparation.
 
 ## Related Awesome Lists
 
