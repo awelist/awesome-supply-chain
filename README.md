@@ -75,6 +75,7 @@ Platforms and tools for analyzing supply chain performance and optimizing operat
 
 Tools and frameworks for managing supply chain risks, compliance, and sustainability.
 
+- [CBAM Factory File](https://cbamfactoryfile.com/calculator) — Free EU CBAM liability calculator and emissions data-preparation software for non-EU exporters and the supply-chain teams collecting their supplier data. Not an accredited verifier.
 - [Resilinc](https://www.resilinc.com/) — Supply chain risk management and resilience platform.
 - [EcoVadis](https://ecovadis.com/) — Sustainability ratings and supplier assessment platform.
 - [Sourcemap](https://www.sourcemap.com/) — Supply chain mapping and transparency platform.
