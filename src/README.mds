@@ -1,41 +1,82 @@
-doc "Awesome Name" {
+doc "Awesome Supply Chain" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of platforms, tools, and technologies for supply chain management, including logistics, procurement, planning, visibility, and optimization systems.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Supply Chain Management Platforms" {
+    | End-to-end platforms for managing supply chain operations and coordination.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [SAP Integrated Business Planning](https://www.sap.com/products/scm/integrated-business-planning.html) — Supply chain planning and analytics platform.
+    | - [Oracle Supply Chain Management](https://www.oracle.com/scm/) — Cloud-based SCM platform covering planning, logistics, and manufacturing.
+    | - [Kinaxis RapidResponse](https://www.kinaxis.com/) — Real-time supply chain planning and orchestration platform.
+    | - [Blue Yonder](https://blueyonder.com/) — Supply chain platform for planning, execution, and optimization.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Logistics & Transportation" {
+    | Tools and platforms for managing freight, transportation, and logistics operations.
+    |
+    | - [Cargoson](https://www.cargoson.com/) — Multi-carrier transport management software for manufacturers and wholesalers.
+    | - [Flexport](https://www.flexport.com/) — Digital freight forwarding and supply chain platform.
+    | - [Project44](https://www.project44.com/) — Real-time transportation visibility platform.
+    | - [FourKites](https://www.fourkites.com/) — Supply chain visibility and tracking solution.
+    | - [Descartes Systems Group](https://www.descartes.com/) — Logistics and routing optimization platform.
+  }
+
+  section "Procurement & Sourcing" {
+    | Platforms for supplier management, procurement processes, and sourcing strategies.
+    |
+    | - [Coupa](https://www.coupa.com/) — Business spend management and procurement platform.
+    | - [Ariba (SAP)](https://www.sap.com/products/spend-management/ariba.html) — Procurement and supplier network platform.
+    | - [Jaggaer](https://www.jaggaer.com/) — Procurement and sourcing platform for enterprises.
+  }
+
+  section "Planning & Forecasting" {
+    | Tools for demand planning, forecasting, and inventory planning.
+    |
+    | - [Anaplan](https://www.anaplan.com/) — Connected planning platform for supply chain and finance.
+    | - [Netstock](https://www.netstock.com/) — Demand planning and inventory optimization software.
+    | - [ToolsGroup](https://www.toolsgroup.com/) — Demand forecasting and supply chain planning solutions.
+  }
+
+  section "Visibility & Tracking" {
+    | Technologies for tracking goods, shipments, and supply chain events in real time.
+    |
+    | - [Tive](https://www.tive.com/) — Real-time shipment tracking with location and condition monitoring.
+    | - [Roambee](https://www.roambee.com/) — IoT-based asset tracking and monitoring platform.
+    | - [Shippeo](https://www.shippeo.com/) — Transportation visibility platform for supply chains.
+  }
+
+  section "Analytics & Optimization" {
+    | Platforms and tools for analyzing supply chain performance and optimizing operations.
+    |
+    | - [Tableau](https://www.tableau.com/) — Data visualization platform for supply chain analytics.
+    | - [Power BI](https://powerbi.microsoft.com/) — Business intelligence platform for reporting and insights.
+    | - [Llamasoft (Coupa Supply Chain Design)](https://www.coupa.com/products/supply-chain-design) — Supply chain modeling and optimization platform.
+  }
+
+  section "Sustainability & Risk Management" {
+    | Tools and frameworks for managing supply chain risks, compliance, and sustainability.
+    |
+    | - [Resilinc](https://www.resilinc.com/) — Supply chain risk management and resilience platform.
+    | - [EcoVadis](https://ecovadis.com/) — Sustainability ratings and supplier assessment platform.
+    | - [Sourcemap](https://www.sourcemap.com/) — Supply chain mapping and transparency platform.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Logistics](https://github.com/brandonhimpfen/awesome-logistics) — Platforms and tools for transportation and logistics.
+    | - [Awesome Warehouse Management](https://github.com/brandonhimpfen/awesome-warehouse-management) — Tools and systems for warehouse operations.
+    | - [Awesome Cold Chain Logistics](https://github.com/brandonhimpfen/awesome-cold-chain-logistics) — Temperature-controlled supply chain systems.
   }
 
   section "Contribute" {
@@ -45,17 +86,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
