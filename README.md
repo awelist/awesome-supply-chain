@@ -45,6 +45,7 @@ Platforms for supplier management, procurement processes, and sourcing strategie
 - [Coupa](https://www.coupa.com/) — Business spend management and procurement platform.
 - [Ariba (SAP)](https://www.sap.com/products/spend-management/ariba.html) — Procurement and supplier network platform.
 - [Jaggaer](https://www.jaggaer.com/) — Procurement and sourcing platform for enterprises.
+- [QuoteTrace Forge Enterprise](https://mb-global-marketplace-commercial.pages.dev/legal/quotetrace-docs.html?lang=en) — Commercial offline Windows x64 industrial quote and BOM audit suite generating traceable Excel/PDF reports.
 
 ## Planning & Forecasting
 
